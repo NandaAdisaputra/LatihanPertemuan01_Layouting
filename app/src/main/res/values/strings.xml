@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Pertemuan01</string>
+    <string name="login">Login</string>
+    <string name="masukkan_username">Masukkan Username</string>
+    <string name="masukkan_password">Masukkan Password</string>
+    <string name="image_login">image_login</string>
+    <string name="image_code">image code</string>
+    <string name="title">Title</string>
+    <string name="deskripsi">Deskripsi</string>
+</resources>
